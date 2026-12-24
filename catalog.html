@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Z-MEN | Fragrance House</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+</head>
+<body>
+<div class="topline"><span>Z-MEN · FRAGRANCE HOUSE</span><span>COLOMBIA · PERFUMERÍA SELECTA</span></div>
+<header>
+ <a class="logo" href="/"><img src="{{ url_for('static',filename='img/carlo-parfum-logo.png') }}" alt="Z-MEN Perfumería" class="brand-logo"></a>
+ <nav><a class="active" href="#inicio">INICIO</a><a href="#los-mas-top">LOS MÁS TOP</a><a href="#catalogo">COLECCIÓN</a><a href="#test-aroma">TEST DE AROMA</a><a href="#contacto">CONTACTO</a></nav>
+ <button class="bag-trigger" id="open-bag" type="button" aria-label="Abrir bolsa">BOLSA <span id="bag-count">0</span> <b>▱</b></button>
+</header>
+
+<main>
+<section class="lux-hero" id="inicio">
+ <div class="hero-copy">
+  <p class="eyebrow">EL ARTE DE DEJAR HUELLA</p>
+  <h1>Tu aroma.<br><em>Tu actitud.</em><br>Tu huella.</h1>
+  <p class="hero-desc">Elige cómo quieres que te recuerden: fresco, intenso o irresistible. Encuentra la esencia que habla por ti, incluso antes de decir una palabra.</p>
+  <a class="gold" href="#catalogo"><span>→</span> DESCUBRIR COLECCIÓN</a>
+  <div class="hero-proof"><b>{{ products|length }}+</b><span>FRAGANCIAS EN<br>NUESTRA COLECCIÓN</span><i></i><b>{{ creators|length }}+</b><span>CASAS Y<br>MARCAS</span></div>
+ </div>
+ <div class="hero-art hero-video-art">
+  <img class="hero-photo" src="{{ url_for('static',filename='img/hero-scent.jpg') }}" alt="Una mujer aplica una fragancia" loading="eager">
+  <div class="hero-video-shade"></div><div class="hero-glow"></div>
+  <div class="hero-stamp">CARLO<br><strong>PARFUM</strong><small>SCENT IS YOUR SIGNATURE</small></div>
+  <div class="hero-side-note">SIGNATURE FRAGRANCES · EST. 2026</div>
+ </div>
+ <div class="hero-index"><span>01</span><i></i><span>04</span></div>
+</section>
+
+<div class="ticker"><span>✦</span> ELEGANCIA EN CADA NOTA <span>✦</span> FRAGANCIAS CON CARÁCTER <span>✦</span> TU ESENCIA, TU FIRMA <span>✦</span></div>
+
+<section class="intro-strip" id="historia">
+ <div><p class="eyebrow">MÁS QUE UN PERFUME</p><h2>El lujo está<br>en los <em>detalles.</em></h2></div>
+ <div class="intro-copy"><p>En Z-MEN reunimos fragancias para cada personalidad y ocasión. Explora nuestra selección por casa creadora, encuentra tus notas favoritas y descubre tu próxima esencia.</p><a href="#catalogo" class="text-link">EXPLORAR LAS MARCAS <span>↗</span></a></div>
+ <div class="rings"><span></span><span></span><span></span><b>CP</b></div>
+</section>
+
+
+<section class="top-picks" id="los-mas-top">
+ <div class="top-picks-bg"></div>
+ <div class="top-picks-heading"><p class="eyebrow">SELECCIÓN ESPECIAL Z-MEN</p><h2>Los que más <em>TOP.</em></h2><p>Fragancias que destacan por su carácter. Explora cada universo y encuentra el aroma que va con tu estilo.</p></div>
+ <div class="top-picks-grid">
+  <a class="top-pick-card" href="/perfume/dior-sauvage-eau-de-parfum"><img src="{{ url_for('static',filename='img/top-sauvage.png') }}" alt="Dior Sauvage, imagen promocional" loading="lazy"><span>01 · FRESCO E INTENSO</span><b>Dior Sauvage</b><small>Explorar fragancia ↗</small></a>
+  <a class="top-pick-card" href="/perfume/versace-eros-flame"><img src="{{ url_for('static',filename='img/top-eros.png') }}" alt="Versace Eros, imagen promocional" loading="lazy"><span>02 · MAGNÉTICO</span><b>Versace Eros Flame</b><small>Explorar fragancia ↗</small></a>
+  <a class="top-pick-card" href="https://wa.me/573010452852?text=Hola%20Z-MEN%2C%20quiero%20consultar%20por%20Invictus" target="_blank" rel="noopener"><img src="{{ url_for('static',filename='img/top-invictus.png') }}" alt="Paco Rabanne Invictus, imagen promocional" loading="lazy"><span>03 · VICTORIOSO</span><b>Invictus</b><small>Consultar disponibilidad ↗</small></a>
+  <a class="top-pick-card" href="/perfume/jean-paul-gaultier-le-male-eau-de-toilette"><img src="{{ url_for('static',filename='img/top-le-male.png') }}" alt="Jean Paul Gaultier Le Male, imagen promocional" loading="lazy"><span>04 · CLÁSICO Y SEDUCTOR</span><b>Le Male</b><small>Explorar fragancia ↗</small></a>
+  <a class="top-pick-card" href="/perfume/chanel-coco-mademoiselle"><img src="{{ url_for('static',filename='img/top-coco.png') }}" alt="Chanel Coco Mademoiselle, imagen promocional" loading="lazy"><span>05 · FLORAL Y SOFISTICADO</span><b>Coco Mademoiselle</b><small>Explorar fragancia ↗</small></a>
+  <a class="top-pick-card" href="/perfume/carolina-herrera-good-girl"><img src="{{ url_for('static',filename='img/top-good-girl.png') }}" alt="Carolina Herrera Good Girl, imagen promocional" loading="lazy"><span>06 · ATREVIDO Y ELEGANTE</span><b>Good Girl</b><small>Explorar fragancia ↗</small></a>
+  <a class="top-pick-card" href="/perfume/ariana-grande-cloud-eau-de-parfum"><img src="{{ url_for('static',filename='img/top-cloud.png') }}" alt="Ariana Grande Cloud, imagen promocional" loading="lazy"><span>07 · DULCE Y ENVOLVENTE</span><b>Cloud</b><small>Explorar fragancia ↗</small></a>
+ </div>
+ <p class="top-picks-note">Las imágenes son piezas visuales de presentación; consulta disponibilidad y detalles del producto por WhatsApp.</p>
+</section>
+
+<section class="scent-quiz" id="test-aroma">
+ <div class="quiz-copy"><p class="eyebrow">ENCUENTRA TU FIRMA OLFATIVA</p><h2>¿Qué aroma va<br>con <em>tu personalidad?</em></h2><p>Responde estas tres preguntas y Z-MEN te recomendará perfumes de nuestra colección.</p><div class="quiz-emblem">Z<span>✦</span>M</div></div>
+ <div class="quiz-panel">
+  <label for="quiz-vibe">¿Qué estilo de aroma te gusta?</label>
+  <select id="quiz-vibe"><option value="fresco">Fresco y limpio</option><option value="dulce">Dulce y envolvente</option><option value="intenso">Intenso y especiado</option><option value="elegante">Elegante y amaderado</option></select>
+  <label for="quiz-gender">¿Para quién buscas el perfume?</label>
+  <select id="quiz-gender"><option value="Unisex">Unisex</option><option value="Hombre">Hombre</option><option value="Mujer">Mujer</option></select>
+  <label for="quiz-occasion">¿En qué momento lo usarías?</label>
+  <select id="quiz-occasion"><option value="Cualquiera">Para cualquier ocasión</option><option value="Día">Durante el día</option><option value="Noche">En la noche</option><option value="Fiesta">Salidas y eventos</option></select>
+  <button class="gold quiz-submit" id="quiz-submit" type="button">REVELAR MIS FRAGANCIAS ↗</button>
+  <div id="quiz-results" class="quiz-results" aria-live="polite"><p>Tu recomendación aparecerá aquí.</p></div>
+ </div>
+</section>
+
+<section class="visual-experience" id="inspiracion">
+ <div class="visual-heading"><div><p class="eyebrow">UN UNIVERSO PARA CADA ESENCIA</p><h2>Inspiración <em>visual.</em></h2></div><p>Diseños e imágenes de fragancias para descubrir su personalidad antes de elegir.</p></div>
+ <div class="visual-gallery">
+  <figure><img src="{{ url_for('static',filename='img/top-sauvage.png') }}" alt="Universo visual de Dior Sauvage" loading="lazy"><figcaption>Fuerza · frescura · carácter</figcaption></figure>
+  <figure><img src="{{ url_for('static',filename='img/top-eros.png') }}" alt="Universo visual de Versace Eros" loading="lazy"><figcaption>Energía · magnetismo</figcaption></figure>
+  <figure><img src="{{ url_for('static',filename='img/top-invictus.png') }}" alt="Universo visual de Invictus" loading="lazy"><figcaption>Victoria · confianza</figcaption></figure>
+  <figure><img src="{{ url_for('static',filename='img/top-le-male.png') }}" alt="Universo visual de Le Male" loading="lazy"><figcaption>Clásico · sofisticación</figcaption></figure>
+  <figure><img src="{{ url_for('static',filename='img/top-coco.png') }}" alt="Universo visual de Coco Mademoiselle" loading="lazy"><figcaption>Elegancia · feminidad</figcaption></figure>
+  <figure><img src="{{ url_for('static',filename='img/top-good-girl.png') }}" alt="Universo visual de Good Girl" loading="lazy"><figcaption>Atrevimiento · distinción</figcaption></figure>
+  <figure><img src="{{ url_for('static',filename='img/top-cloud.png') }}" alt="Universo visual de Cloud" loading="lazy"><figcaption>Dulzura · suavidad</figcaption></figure>
+ </div>
+ <p class="visual-note">Galería editorial de productos. No representa patrocinios ni recomendaciones de celebridades.</p>
+</section>
+
+<section class="winner-cta">
+ <div><p class="eyebrow">TU PRESENCIA EMPIEZA CON UN AROMA</p><h2>CÓMPRALO YA.<br><em>NO TE QUEDES SIN OLOR COMO GANADOR.</em></h2><p>Elige tu fragancia, deja tu huella y haz que cada entrada se recuerde.</p></div>
+ <a class="gold" href="https://wa.me/573010452852?text=Hola%20Z-MEN%2C%20quiero%20elegir%20mi%20perfume" target="_blank" rel="noopener">COMPRAR POR WHATSAPP ↗</a>
+</section>
+
+<section class="catalog" id="catalogo">
+ <div class="section-title"><div><p class="eyebrow">LA COLECCIÓN Z-MEN</p><h2>Encuentra tu <em>fragancia.</em></h2></div><p>Busca por nombre, filtra por género o selecciona una casa creadora para ver únicamente sus perfumes.</p></div>
+ <div class="filter-panel">
+  <label class="search-wrap"><span>⌕</span><input id="search" placeholder="Buscar perfume o marca..." type="search"></label>
+  <details class="multi-filter"><summary>Género <span>＋</span></summary><div class="filter-options">{% for g in ["Hombre","Mujer","Unisex"] %}<label><input type="checkbox" class="filter-check" data-filter="gender" value="{{ g }}"> {{ g }}</label>{% endfor %}</div></details>
+  <details class="multi-filter creator-filter"><summary>Casa creadora <span>＋</span></summary><div class="filter-options creator-options">{% for creator in creators %}<label><input type="checkbox" class="filter-check" data-filter="creator" value="{{ creator }}"> {{ creator }}</label>{% endfor %}</div></details>
+  <details class="multi-filter"><summary>Ocasión <span>＋</span></summary><div class="filter-options">{% for o in ["Día","Noche","Fiesta"] %}<label><input type="checkbox" class="filter-check" data-filter="occasion" value="{{ o }}"> {{ o }}</label>{% endfor %}</div></details>
+ </div>
+ <div class="catalog-meta"><span id="count">{{ products|length }} FRAGANCIAS</span><span>ORDENADO POR CASA CREADORA</span></div>
+ <div id="catalog-groups">
+ {% for group in products|groupby("creator") %}
+ <section class="creator-section" data-creator-section="{{ group.grouper }}">
+  <div class="creator-heading"><div><small>CASA CREADORA</small><h3>{{ group.grouper }}</h3></div><span>{{ group.list|length }} FRAGANCIAS <i>✦</i></span></div>
+  <div class="product-grid">
+  {% for p in group.list %}
+   <article class="product" data-name="{{ p.name|lower }}" data-brand="{{ p.brand }}" data-creator="{{ p.creator }}" data-gender="{{ p.gender }}" data-occasion="{{ p.occasion }}" data-tone="{{ p.tone }}">
+    <a class="photo photo-empty product-photo-link" href="{{ url_for('perfume_detail',slug=p.slug) }}" aria-label="Ver información de {{ p.name }}"><img src="{{ p.image if p.image else url_for('static',filename='img/perfumes/' ~ p.slug ~ '.jpg') }}" alt="Foto de {{ p.name }}" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()"><span>{{ p.brand }}</span><div class="photo-guide"><strong>AÑADE TU FOTOGRAFÍA</strong><small>600 × 750 px · JPG</small><small>{{ p.slug }}.jpg</small></div><b>↗</b></a>
+    <div class="product-info"><p class="product-house">{{ p.creator }}</p><h4><a href="{{ url_for('perfume_detail',slug=p.slug) }}">{{ p.name }}</a></h4><p class="meta">{{ p.gender }} <i>·</i> {{ p.occasion }}</p><p class="notes">{{ p.notes }}</p><span class="card-arrow">↗</span><button class="add-bag" type="button" data-slug="{{ p.slug }}" data-name="{{ p.name }}" data-creator="{{ p.creator }}" aria-label="Añadir {{ p.name }} a la bolsa">＋ AÑADIR A LA BOLSA</button></div>
+   </article>
+  {% endfor %}
+  </div>
+ </section>
+ {% endfor %}
+ </div>
+ <p id="empty" hidden class="empty">No encontramos fragancias con esos filtros. Prueba con otra búsqueda.</p>
+</section>
+
+<section class="journey">
+ <div class="journey-head"><div><p class="eyebrow">UN VIAJE OLFATIVO</p><h2>Tu próxima historia<br>comienza con <em>un aroma.</em></h2></div><p>Desde notas frescas y luminosas hasta acordes profundos, cálidos y envolventes.</p></div>
+ <div class="journey-content"><div class="journey-bottle journey-photo"><img src="{{ url_for('static',filename='img/journey-model.webp') }}" alt="Hombre con una fragancia" loading="lazy"><div class="journey-photo-shade"></div><span>SCENT<br>IS YOUR<br><b>SIGNATURE</b></span></div><div class="journey-steps">
+  <article><small>01 / FRESCO</small><h3>Ligero y vibrante</h3><p>Para acompañar el día con energía y frescura.</p></article>
+  <article><small>02 / FLORAL & FRUTAL</small><h3>Expresivo y luminoso</h3><p>Notas que transmiten personalidad y encanto.</p></article>
+  <article><small>03 / ÁMBAR & DULCE</small><h3>Cálido e inolvidable</h3><p>Una estela envolvente para momentos especiales.</p></article>
+  <article><small>04 / AMADERADO</small><h3>Profundo y elegante</h3><p>Carácter, presencia y sofisticación.</p></article>
+ </div></div>
+</section>
+
+<section class="craft">
+ <div class="craft-heading"><p class="eyebrow">Z-MEN · SELECCIÓN</p><h2>Tradición, carácter<br>y <em>distinción.</em></h2><p>Cada casa creadora tiene un lenguaje propio. Explora sus universos y encuentra el que mejor conecta contigo.</p></div>
+ <div class="craft-visual"><img src="{{ url_for('static',filename='img/hero-man.jpg') }}" alt="Universo de fragancias"><span>THE ART OF<br><b>FRAGRANCE</b></span></div>
+ <div class="craft-points"><div><b>01</b><h3>Casas reconocidas</h3><p>Una selección de marcas y creadores internacionales.</p></div><div><b>02</b><h3>Perfiles diversos</h3><p>Opciones frescas, florales, dulces, ambaradas y amaderadas.</p></div><div><b>03</b><h3>Tu estilo</h3><p>Encuentra aromas para el día, la noche y ocasiones especiales.</p></div></div>
+</section>
+
+<section class="limited">
+ <div class="limited-head"><div><p class="eyebrow">AMPLÍA TUS HORIZONTES</p><h2>Una colección en<br>constante <em>evolución.</em></h2></div><a href="#catalogo" class="text-link">VER TODAS LAS FRAGANCIAS ↗</a></div>
+ <div class="limited-cards"><div><span>Z-MEN</span><b>01</b><p>Encuentra tu próxima firma olfativa.</p></div><div><span>DISCOVER</span><b>02</b><p>Explora nuevas casas creadoras.</p></div><div><span>YOUR ESSENCE</span><b>03</b><p>El aroma correcto habla por ti.</p></div></div>
+</section>
+
+<section class="contact" id="contacto"><p class="eyebrow">HABLEMOS DE FRAGANCIAS</p><h2>Tu próxima esencia<br>está <em>esperándote.</em></h2><p>¿Buscas una fragancia o necesitas ayuda para elegir? Escríbenos.</p><div class="social-links"><a class="social-card whatsapp" href="https://wa.me/573010452852" target="_blank" rel="noopener"><img class="social-logo" src="{{ url_for('static',filename='img/whatsapp.svg') }}" alt=""><span><b>WHATSAPP</b><small>+57 301 045 2852</small></span><strong>↗</strong></a><a class="social-card tiktok" href="https://www.tiktok.com/@carloparfum" target="_blank" rel="noopener"><img class="social-logo" src="{{ url_for('static',filename='img/tiktok.svg') }}" alt=""><span><b>TIKTOK</b><small>@carloparfum</small></span><strong>↗</strong></a></div></section>
+<section class="brand-portrait" aria-label="Imagen de Z-MEN">
+ <div class="brand-portrait-copy"><p class="eyebrow">Z-MEN · THE ART OF ELEGANCE</p><h2>La belleza de<br><em>dejar huella.</em></h2><p>Una esencia puede convertirse en un recuerdo inolvidable.</p></div>
+ <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZkv_xjsQ50PLB9OOW3yAGufNx9PRqDdn-_pavoN27Dw&s=10" alt="Retrato de mujer para Z-MEN" loading="lazy">
+</section>
+</main>
+<div class="bag-overlay" id="bag-overlay" hidden></div><aside class="bag-drawer" id="bag-drawer" aria-label="Bolsa de compras" aria-hidden="true"><div class="bag-head"><div><small>Z-MEN</small><h2>Tu bolsa <em>de fragancias</em></h2></div><button id="close-bag" type="button" aria-label="Cerrar bolsa">×</button></div><p class="bag-subtitle">Tus selecciones, reunidas en un solo lugar.</p><div id="bag-items" class="bag-items"></div><div class="bag-footer"><div class="bag-total"><span>FRAGANCIAS</span><b id="bag-total">0</b></div><a id="checkout-bag" class="gold checkout-bag" href="https://wa.me/573010452852" target="_blank" rel="noopener">CONSULTAR PEDIDO POR WHATSAPP ↗</a><button id="clear-bag" class="clear-bag" type="button">VACIAR BOLSA</button></div></aside>
+<footer><a class="logo" href="/"><img src="{{ url_for('static',filename='img/carlo-parfum-logo.png') }}" alt="Z-MEN Perfumería" class="brand-logo"></a><span>© 2026 Z-MEN · COLOMBIA</span><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
+<script src="{{ url_for('static',filename='js/catalog.js') }}"></script>
+</body></html>
