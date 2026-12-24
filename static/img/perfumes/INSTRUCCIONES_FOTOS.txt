@@ -1,0 +1,124 @@
+MAISON ÉLIXIR — ENLACES PARA LAS 90 FOTOGRAFÍAS
+
+AHORA PUEDES PEGAR UN ENLACE DIRECTO A LA FOTO. No necesitas descargarla.
+
+1. Abre el archivo products.json en la carpeta principal del proyecto.
+2. Busca el perfume por su nombre.
+3. En ese mismo bloque, cambia "image": "" por "image": "PEGA_AQUÍ_EL_ENLACE_DIRECTO_DE_LA_FOTO".
+   Ejemplo: "image": "https://sitio.com/foto-perfume.jpg"
+4. Guarda products.json y recarga el catálogo. La foto aparecerá en la tarjeta y en la ficha del perfume.
+
+IMPORTANTE: usa un enlace directo a un archivo de imagen (JPG, PNG o WEBP), no el enlace de una página de Google Imágenes. El sitio donde está alojada la foto debe permitir mostrarla desde otras páginas.
+
+Si dejas "image": "", el catálogo seguirá buscando la foto local con el nombre del perfume.
+
+También puedes guardar la foto localmente en esta carpeta con el nombre exacto de la lista siguiente. Tamaño recomendado: 600 × 750 píxeles (proporción 4:5); se ajusta automáticamente.
+
+Nombres de archivo locales de referencia:
+
+01. Jean Paul Gaultier Le Male Eau de Toilette  →  jean-paul-gaultier-le-male-eau-de-toilette.jpg
+02. Jean Paul Gaultier Le Male Le Parfum  →  jean-paul-gaultier-le-male-le-parfum.jpg
+03. Jean Paul Gaultier Le Male Elixir  →  jean-paul-gaultier-le-male-elixir.jpg
+04. Jean Paul Gaultier Ultra Male  →  jean-paul-gaultier-ultra-male.jpg
+05. Jean Paul Gaultier Le Beau Le Parfum  →  jean-paul-gaultier-le-beau-le-parfum.jpg
+06. Jean Paul Gaultier Scandal Pour Homme  →  jean-paul-gaultier-scandal-pour-homme.jpg
+07. Jean Paul Gaultier Divine  →  jean-paul-gaultier-divine.jpg
+08. Jean Paul Gaultier La Belle Le Parfum  →  jean-paul-gaultier-la-belle-le-parfum.jpg
+09. Jean Paul Gaultier Classique Eau de Toilette  →  jean-paul-gaultier-classique-eau-de-toilette.jpg
+10. Lattafa Khamrah  →  lattafa-khamrah.jpg
+11. Lattafa Khamrah Qahwa  →  lattafa-khamrah-qahwa.jpg
+12. Lattafa Asad  →  lattafa-asad.jpg
+13. Lattafa Asad Elixir  →  lattafa-asad-elixir.jpg
+14. Lattafa Yara (Rosa)  →  lattafa-yara-rosa.jpg
+15. Lattafa Fakhar Black  →  lattafa-fakhar-black.jpg
+16. Lattafa Fakhar Rose  →  lattafa-fakhar-rose.jpg
+17. Lattafa Bade'e Al Oud Oud for Glory  →  lattafa-bade-e-al-oud-oud-for-glory.jpg
+18. Lattafa Bade'e Al Oud Sublime  →  lattafa-bade-e-al-oud-sublime.jpg
+19. Lattafa Afeef  →  lattafa-afeef.jpg
+20. Lattafa Ameer Al Oudh Intense Oud  →  lattafa-ameer-al-oudh-intense-oud.jpg
+21. Lattafa Nebras  →  lattafa-nebras.jpg
+22. Lattafa Raghba Wood Intense  →  lattafa-raghba-wood-intense.jpg
+23. Armaf Club de Nuit Intense Man Pure Parfum  →  armaf-club-de-nuit-intense-man-pure-parfum.jpg
+24. Armaf Club de Nuit Sillage  →  armaf-club-de-nuit-sillage.jpg
+25. Armaf Club de Nuit Woman  →  armaf-club-de-nuit-woman.jpg
+26. Armaf Club de Nuit Urban Man Elixir  →  armaf-club-de-nuit-urban-man-elixir.jpg
+27. Armaf Odyssey Mandarin Sky  →  armaf-odyssey-mandarin-sky.jpg
+28. Armaf Odyssey Aqua  →  armaf-odyssey-aqua.jpg
+29. Afnan 9PM  →  afnan-9pm.jpg
+30. Afnan Turathi Blue  →  afnan-turathi-blue.jpg
+31. Afnan Supremacy Not Only Intense  →  afnan-supremacy-not-only-intense.jpg
+32. Afnan Modest Une  →  afnan-modest-une.jpg
+33. Al Haramain Amber Oud Gold Edition  →  al-haramain-amber-oud-gold-edition.jpg
+34. Al Haramain Détour Noir  →  al-haramain-d-tour-noir.jpg
+35. Rasasi Hawas  →  rasasi-hawas.jpg
+36. Rasasi Hawas Ice  →  rasasi-hawas-ice.jpg
+37. Rasasi Shuhrah Pour Homme  →  rasasi-shuhrah-pour-homme.jpg
+38. Maison Alhambra Jean Lowe Immortel  →  maison-alhambra-jean-lowe-immortel.jpg
+39. French Avenue Liquid Brun  →  french-avenue-liquid-brun.jpg
+40. French Avenue Black Friday  →  french-avenue-black-friday.jpg
+41. French Avenue Kiss  →  french-avenue-kiss.jpg
+42. Mast Rome Imagine  →  mast-rome-imagine.jpg
+43. Mast Rome Melancholia  →  mast-rome-melancholia.jpg
+44. Swiss Arabian Shaghaf Oud  →  swiss-arabian-shaghaf-oud.jpg
+45. Tom Ford Ombré Leather  →  tom-ford-ombr-leather.jpg
+46. Tom Ford Oud Wood  →  tom-ford-oud-wood.jpg
+47. Tom Ford Tobacco Vanille  →  tom-ford-tobacco-vanille.jpg
+48. Tom Ford Lost Cherry  →  tom-ford-lost-cherry.jpg
+49. Ralph Lauren Polo Blue Parfum  →  ralph-lauren-polo-blue-parfum.jpg
+50. Ralph Lauren Polo Red Parfum  →  ralph-lauren-polo-red-parfum.jpg
+51. Ralph Lauren Polo Black  →  ralph-lauren-polo-black.jpg
+52. Calvin Klein Eternity Eau de Parfum  →  calvin-klein-eternity-eau-de-parfum.jpg
+53. Calvin Klein CK One  →  calvin-klein-ck-one.jpg
+54. Calvin Klein Euphoria  →  calvin-klein-euphoria.jpg
+55. Carolina Herrera Good Girl  →  carolina-herrera-good-girl.jpg
+56. Carolina Herrera 212 VIP  →  carolina-herrera-212-vip.jpg
+57. Carolina Herrera 212 VIP Black  →  carolina-herrera-212-vip-black.jpg
+58. Carolina Herrera Bad Boy Cobalt  →  carolina-herrera-bad-boy-cobalt.jpg
+59. Ariana Grande Cloud Eau de Parfum  →  ariana-grande-cloud-eau-de-parfum.jpg
+60. Billie Eilish Eilish N.º 1  →  billie-eilish-eilish-n-1.jpg
+61. Coach for Men  →  coach-for-men.jpg
+62. Coach Dreams  →  coach-dreams.jpg
+63. Michael Kors Wonderlust  →  michael-kors-wonderlust.jpg
+64. Michael Kors Gorgeous  →  michael-kors-gorgeous.jpg
+65. Le Labo Santal 33  →  le-labo-santal-33.jpg
+66. Bond No. 9 Greenwich Village  →  bond-no-9-greenwich-village.jpg
+67. Dior Sauvage Eau de Parfum  →  dior-sauvage-eau-de-parfum.jpg
+68. Dior J'adore  →  dior-j-adore.jpg
+69. Bleu de Chanel Eau de Parfum  →  bleu-de-chanel-eau-de-parfum.jpg
+70. Chanel Coco Mademoiselle  →  chanel-coco-mademoiselle.jpg
+71. Yves Saint Laurent Y Eau de Parfum  →  yves-saint-laurent-y-eau-de-parfum.jpg
+72. Yves Saint Laurent Libre Eau de Parfum  →  yves-saint-laurent-libre-eau-de-parfum.jpg
+73. Prada Paradoxe Eau de Parfum  →  prada-paradoxe-eau-de-parfum.jpg
+74. Lancôme La Vie Est Belle  →  lanc-me-la-vie-est-belle.jpg
+75. Acqua di Giò Parfum  →  acqua-di-gi-parfum.jpg
+76. Azzaro Wanted  →  azzaro-wanted.jpg
+77. Valentino Born in Roma Intense Hombre  →  valentino-born-in-roma-intense-hombre.jpg
+78. Valentino Born in Roma Intense Mujer  →  valentino-born-in-roma-intense-mujer.jpg
+79. Paco Rabanne 1 Million Elixir  →  paco-rabanne-1-million-elixir.jpg
+80. Paco Rabanne Phantom  →  paco-rabanne-phantom.jpg
+81. Emporio Armani Stronger With You Intensely  →  emporio-armani-stronger-with-you-intensely.jpg
+82. Versace Eros Flame  →  versace-eros-flame.jpg
+83. Versace Dylan Blue  →  versace-dylan-blue.jpg
+84. Elizabeth Arden Green Tea Eau de Toilette  →  elizabeth-arden-green-tea-eau-de-toilette.jpg
+85. Creed Aventus  →  creed-aventus.jpg
+86. Parfums de Marly Layton  →  parfums-de-marly-layton.jpg
+87. Parfums de Marly Delina  →  parfums-de-marly-delina.jpg
+88. Maison Francis Kurkdjian Baccarat Rouge 540  →  maison-francis-kurkdjian-baccarat-rouge-540.jpg
+89. Xerjoff Erba Pura  →  xerjoff-erba-pura.jpg
+90. Mancera Sicily  →  mancera-sicily.jpg
+
+
+NUEVA COLECCIÓN ORIENTICA — FOTOS PENDIENTES
+
+Guarda cada fotografía en esta misma carpeta:
+static/img/perfumes/
+
+Usa formato JPG y estos nombres exactos:
+- orientica-amber-rouge.jpg
+- orientica-royal-amber.jpg
+- orientica-amber-noir.jpg
+- orientica-oud-saffron.jpg
+- orientica-velvet-gold.jpg
+
+Tamaño recomendado: 600 × 750 píxeles (proporción 4:5).
+No cambies los nombres. Si el archivo se llama exactamente así, aparecerá automáticamente en la tarjeta y en la ficha del perfume.
